@@ -66,3 +66,14 @@ form.addEventListener('submit', async (e) => {
     }
     btn.disabled = false;
 });
+
+// Mobile menu
+const menuBtn = document.querySelector('.menu-btn');
+const siteNav = document.getElementById('site-nav');
+function setMenu(open) {
+    menuBtn.setAttribute('aria-expanded', String(open));
+    siteNav.classList.toggle('open', open);
+}
+menuBtn.addEventListener('click', () => setMenu(menuBtn.getAttribute('aria-expanded') !== 'true'));
+siteNav.addEventListener('click', (e) => { if (e.target.closest('a')) setMenu(false); });
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setMenu(false); });
