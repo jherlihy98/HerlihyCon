@@ -11,13 +11,9 @@ h2 { text-align: center; color: var(--navy); margin: 0 0 2rem; }
 /* Header */
 .site-header { position: sticky; top: 0; z-index: 50; background: #fff; box-shadow: 0 1px 0 rgba(0,0,0,.08), 0 4px 16px rgba(0,0,0,.06); }
 .bar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 72px; }
-.logo { height: 48px; width: auto; max-width: 60vw; }
-/* Logo as a solid blue silhouette: the image keeps the size, a navy block shows through its shape */
-.brand { display: block; line-height: 0; }
-@supports (mask-image: url(x)) or (-webkit-mask-image: url(x)) {
-    .brand { background: var(--navy); -webkit-mask: url('Images/HC Letter head.png') left center / contain no-repeat; mask: url('Images/HC Letter head.png') left center / contain no-repeat; }
-    .brand .logo { visibility: hidden; }
-}
+.brand { display: block; text-decoration: none; }
+.wordmark { display: block; color: var(--navy); font: bold clamp(.78rem, 3.4vw, 1.05rem) 'Trebuchet MS', Arial, sans-serif; letter-spacing: .08em; text-transform: uppercase; white-space: nowrap; }
+.wordmark .cap { font-size: 1.6em; }
 .site-header nav ul { list-style: none; display: flex; align-items: center; gap: .25rem; margin: 0; padding: 0; }
 .site-header nav a { display: block; padding: .6rem .9rem; color: var(--navy); font-weight: bold; text-decoration: none; border-bottom: 3px solid transparent; }
 .site-header nav a:hover { border-color: var(--gold); }
