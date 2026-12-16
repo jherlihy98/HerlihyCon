@@ -9,21 +9,33 @@
     <script src="app.js" defer></script>
 </head>
 <body>
-    <header class="hero">
-        <div class="container">
-            <img src="Images/HC Letter head.png" alt="Herlihy Construction" class="logo">
-            <h1>Header</h1>
-            <p>Subtext</p>
-            <nav aria-label="Main">
+    <header class="site-header">
+        <div class="bar container">
+            <a href="#top" class="brand"><img src="Images/HC Letter head.png" alt="Herlihy Construction" class="logo"></a>
+            <button type="button" class="menu-btn" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span></span></button>
+            <nav id="site-nav" aria-label="Main">
                 <ul>
                     <li><a href="#services">Services</a></li>
                     <li><a href="#projects">Projects</a></li>
                     <li><a href="#about">About Us</a></li>
                     <li><a href="#contact">Contact</a></li>
+                    <li class="nav-cta"><a href="#contact">Get a Quote</a></li>
                 </ul>
             </nav>
         </div>
     </header>
+
+    <section id="top" class="hero">
+        <div class="container">
+            <p class="eyebrow">25+ Years of Experience</p>
+            <h1>Custom homes, remodels &amp; general contracting</h1>
+            <p class="lead">Quality construction and woodworking, from the first sketch to the final walkthrough.</p>
+            <div class="hero-actions">
+                <a class="btn btn-gold" href="#contact">Request a Quote</a>
+                <a class="btn btn-ghost" href="#projects">View Our Work</a>
+            </div>
+        </div>
+    </section>
 
     <main>
         <section id="services" class="services">
@@ -84,7 +96,7 @@
                 <h2>Contact Us</h2>
                 <p>Have a project in mind? Reach out for a consultation or quote.</p>
                 <!-- Replace YOUR_FORM_ID with your Formspree form ID (formspree.io) -->
-                <form id="contact-form" action="https://formspree.io/f/xljnlrlv" method="post">
+                <form id="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="post">
                     <label for="name">Name</label>
                     <input type="text" id="name" name="name" autocomplete="name" required>
 
